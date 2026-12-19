@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  .bg-equalpath-gradient {
+    background: linear-gradient(135deg, #4c1d95 0%, #6d28d9 48%, #3b82f6 100%);
+  }
+
+  .bg-equalpath-soft {
+    background: linear-gradient(135deg, #faf5ff 0%, #ede9fe 45%, #eff6ff 100%);
+  }
+
+  .text-equalpath-gradient {
+    background: linear-gradient(135deg, #4c1d95 0%, #7c3aed 50%, #2563eb 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
